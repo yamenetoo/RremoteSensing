@@ -6,6 +6,17 @@ Maintained by **Mohamad Yamen Al-Mohamad**, Department of Statistics, University
 
 ---
 
+## Choose a project
+
+| Research task | Project documentation |
+|---|---|
+| Dynamic World land-cover maps and area statistics | [lulc_toolkit](lulc_toolkit/README.md) |
+| Land-cover change projection and uncertainty | [jableh_ca_markov](jableh_ca_markov/README.md) |
+| Satellite data discovery and download | [geedownload](geedownload/README.md) |
+| Spectral library processing | [USGS](USGS/README.md) |
+
+The [PD-CTMC](PD-CTMC/) folder currently contains only an empty documentation placeholder; it is not presented as an available implementation. Install the selected package independently and consult its data and account requirements.
+
 ## Table of contents
 
 1. [Repository map](#1-repository-map)
@@ -56,7 +67,7 @@ RremoteSensing/
 └── USGS/                             Python package: USGS Spectral Library v7 -> interpolation functions
     ├── usgs_splib07_processor/       core.py, builder.py, __init__.py
     ├── Chapter_1.csv ... Chapter_7.csv   index tables of the library (chapters 1-7)
-    ├── pyproject.toml  requirements.txt  readme.md
+    ├── pyproject.toml  requirements.txt  README.md
 ```
 
 ## 2. Projects at a glance
