@@ -389,3 +389,10 @@ Issues and pull requests are welcome.
 **Mohamad Yamen Al-Mohamad**
 Department of Statistics, University of Tabriz, Tabriz, Iran
 yamenmohamad@tabrizu.ac.ir · ORCID [0009-0009-1665-7203](https://orcid.org/0009-0009-1665-7203) · GitHub [@yamenetoo](https://github.com/yamenetoo)
+
+## Related geospatial tools
+
+- [SRF_S2](https://github.com/yamenetoo/SRF_S2) — Sentinel-2 spectral response processing.
+- [Sismic-V1](https://github.com/yamenetoo/Sismic-V1) — USGS earthquake catalogue analysis.
+
+If these tools are useful in your work, consider starring the relevant repository and sharing reproducible feedback.
